@@ -15,3 +15,7 @@ python3 -m http.server 3000 --directory site
 ```
 
 Depois, acesse `http://localhost:3000`.
+
+## Página publicada
+
+A página será publicada pelo GitHub Pages em `https://ocedran.github.io/pagina-web/`.
